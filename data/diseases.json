@@ -1,0 +1,106 @@
+﻿{
+  "flu": {
+    "name": "Influenza",
+    "common_name": "Flu",
+    "search_keywords": "influenza, flu, viral infection, respiratory illness, fever, cough, sore throat",
+    "symptoms": "Fever, chills, muscle aches, cough, congestion, runny nose, headaches, fatigue",
+    "prevention": "Annual flu vaccination, frequent hand washing, avoiding close contact with sick individuals, covering mouth when coughing or sneezing",
+    "treatment": "Rest, fluids, over-the-counter fever reducers (acetaminophen, ibuprofen). Antiviral drugs may be prescribed in severe cases."
+  },
+  "cold": {
+    "name": "Common Cold",
+    "common_name": "Cold",
+    "search_keywords": "common cold, rhinovirus, nasal congestion, runny nose, sneezing",
+    "symptoms": "Runny or stuffy nose, sore throat, cough, congestion, slight body aches, mild headache, sneezing, low-grade fever",
+    "prevention": "Frequent hand washing, avoiding touching face, staying away from people with colds, not sharing utensils or personal items",
+    "treatment": "Rest, fluids, over-the-counter cold medicines, gargling with salt water, using humidifiers"
+  },
+  "covid": {
+    "name": "COVID-19",
+    "common_name": "Coronavirus",
+    "search_keywords": "covid, coronavirus, sars-cov-2, pandemic, respiratory illness",
+    "symptoms": "Fever, dry cough, tiredness, loss of taste or smell, difficulty breathing, chest pain",
+    "prevention": "Vaccination, wearing masks in crowded places, physical distancing, good ventilation, hand hygiene",
+    "treatment": "Rest, hydration, over-the-counter medications for symptoms. Severe cases may require hospitalization and specific antiviral treatments."
+  },
+  "diabetes": {
+    "name": "Diabetes Mellitus",
+    "common_name": "Diabetes",
+    "search_keywords": "diabetes, blood sugar, insulin, type 1 diabetes, type 2 diabetes, hyperglycemia",
+    "symptoms": "Increased thirst, frequent urination, extreme hunger, unexplained weight loss, fatigue, blurred vision, slow-healing sores",
+    "prevention": "Maintain healthy weight, exercise regularly, eat balanced diet, limit sugar intake, regular health check-ups",
+    "treatment": "Monitoring blood sugar, insulin therapy (type 1), oral medications (type 2), diet management, regular exercise"
+  },
+  "malaria": {
+    "name": "Malaria",
+    "common_name": "Malaria",
+    "search_keywords": "malaria, mosquito-borne disease, plasmodium, fever, chills",
+    "symptoms": "High fever, chills, headache, nausea, vomiting, muscle pains, fatigue, sweating",
+    "prevention": "Use insect repellent, sleep under mosquito nets, wear protective clothing, take antimalarial drugs when traveling to endemic areas",
+    "treatment": "Antimalarial medications (chloroquine, artemisinin-based combination therapies), supportive care, early diagnosis is crucial"
+  },
+  "asthma": {
+    "name": "Asthma",
+    "common_name": "Asthma",
+    "search_keywords": "asthma, breathing difficulty, wheezing, shortness of breath, respiratory condition",
+    "symptoms": "Shortness of breath, chest tightness, wheezing, coughing (especially at night or early morning)",
+    "prevention": "Identify and avoid triggers (allergens, pollution), use inhalers as prescribed, get flu shots, monitor breathing",
+    "treatment": "Quick-relief inhalers (bronchodilators), long-term control medications (inhaled corticosteroids), avoiding triggers"
+  },
+  "hypertension": {
+    "name": "Hypertension",
+    "common_name": "High Blood Pressure",
+    "search_keywords": "hypertension, high blood pressure, hbp, cardiovascular disease",
+    "symptoms": "Often no symptoms. Severe hypertension may cause headaches, shortness of breath, nosebleeds, flushing, dizziness",
+    "prevention": "Reduce salt intake, eat healthy diet, exercise regularly, maintain healthy weight, limit alcohol, don't smoke",
+    "treatment": "Lifestyle changes, diuretics, ACE inhibitors, calcium channel blockers, beta blockers, regular monitoring"
+  },
+  "tuberculosis": {
+    "name": "Tuberculosis",
+    "common_name": "TB",
+    "search_keywords": "tuberculosis, tb, bacterial infection, lung disease, mycobacterium tuberculosis",
+    "symptoms": "Cough lasting more than 3 weeks, chest pain, coughing up blood, fatigue, fever, night sweats, chills, weight loss",
+    "prevention": "BCG vaccination (in some countries), avoiding close contact with active TB patients, good ventilation, early detection",
+    "treatment": "Long-term antibiotic regimen (6-9 months) with drugs like isoniazid, rifampin, ethambutol, pyrazinamide"
+  },
+  "hepatitis": {
+    "name": "Hepatitis",
+    "common_name": "Hepatitis",
+    "search_keywords": "hepatitis, liver inflammation, viral hepatitis, hepatitis a, hepatitis b, hepatitis c",
+    "symptoms": "Fatigue, nausea, vomiting, abdominal pain, loss of appetite, fever, dark urine, jaundice (yellowing of skin and eyes)",
+    "prevention": "Vaccination (for hepatitis A and B), practice safe sex, don't share needles, practice good hygiene, safe food handling",
+    "treatment": "Rest, adequate nutrition, fluids, antiviral medications for chronic cases. Liver transplant in severe cases."
+  },
+  "typhoid": {
+    "name": "Typhoid Fever",
+    "common_name": "Typhoid",
+    "search_keywords": "typhoid, typhoid fever, salmonella typhi, enteric fever, contaminated water",
+    "symptoms": "High fever, headache, stomach pain, weakness, constipation or diarrhea, rose-colored spots on chest",
+    "prevention": "Vaccination, drink safe water, practice good hygiene, proper food handling, avoid street food in endemic areas",
+    "treatment": "Antibiotics (ciprofloxacin, azithromycin), rehydration, proper nutrition. Drug-resistant strains require specific antibiotics."
+  },
+  "chickenpox": {
+    "name": "Chickenpox",
+    "common_name": "Chickenpox",
+    "search_keywords": "chickenpox, varicella, viral infection, itchy rash, blisters",
+    "symptoms": "Itchy rash that turns into blisters, fever, headache, loss of appetite, tiredness",
+    "prevention": "Varicella vaccine, avoid contact with infected individuals, good hygiene practices",
+    "treatment": "Calamine lotion for itching, antihistamines, acetaminophen for fever (avoid aspirin), antiviral drugs in severe cases"
+  },
+  "dengue": {
+    "name": "Dengue Fever",
+    "common_name": "Dengue",
+    "search_keywords": "dengue, breakbone fever, mosquito-borne, aedes mosquito, tropical disease",
+    "symptoms": "High fever, severe headache, pain behind the eyes, joint and muscle pain, fatigue, nausea, vomiting, skin rash",
+    "prevention": "Eliminate mosquito breeding sites, use mosquito repellent, wear protective clothing, use mosquito nets",
+    "treatment": "No specific treatment - supportive care with fluids, pain relievers (avoid aspirin and NSAIDs), rest, medical monitoring"
+  },
+  "pneumonia": {
+    "name": "Pneumonia",
+    "common_name": "Pneumonia",
+    "search_keywords": "pneumonia, lung infection, bacterial pneumonia, viral pneumonia, chest infection",
+    "symptoms": "Cough with phlegm, fever, chills, difficulty breathing, chest pain, fatigue, confusion (in older adults)",
+    "prevention": "Vaccination (pneumococcal and flu vaccines), good hygiene, don't smoke, manage chronic conditions, healthy lifestyle",
+    "treatment": "Antibiotics for bacterial pneumonia, antiviral drugs for viral cases, fever reducers, cough medicine, rest, fluids"
+  }
+}

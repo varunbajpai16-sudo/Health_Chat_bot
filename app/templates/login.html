@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% block title %}Login | Health Chatbot{% endblock %}
+{% block content %}
+
+<!-- HEADER -->
+<header>
+  <h1>🔐 Welcome Back</h1>
+  <p>Please log in to continue</p>
+</header>
+
+<!-- LOGIN FORM -->
+<div class="register-container">
+  <form method="post" action="{{ url_for('auth.login') }}">
+    <h2>Login</h2>
+    
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input type="text" name="username" placeholder="Enter your username" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" name="password" placeholder="Enter your password" required>
+    </div>
+    
+    <button type="submit" class="btn">Login</button>
+    
+    <p class="footer-text">
+      New user? <a href="{{ url_for('auth.register') }}">Sign Up</a>
+    </p>
+  </form>
+</div>
+
+<style>
+  /* CONTAINER */
+  .register-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  }
+
+  .register-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #007BFF; /* Blue color */
+  }
+
+  /* INPUT FIELDS */
+  .form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .form-group label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+  }
+  .form-group input {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+  }
+  .form-group input:focus {
+    border-color: #007BFF; /* Blue focus */
+    outline: none;
+  }
+
+  /* BUTTON */
+  .btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #007BFF, #00A1FF); /* Blue gradient */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+  .btn:hover {
+    background: linear-gradient(135deg, #0056b3, #0077cc); /* Darker blue on hover */
+  }
+
+  /* FOOTER TEXT */
+  .footer-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  .footer-text a {
+    color: #007BFF; /* Blue link */
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .footer-text a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+{% endblock %}

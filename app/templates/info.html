@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% block title %}Health Info | Health Chatbot{% endblock %}
+{% block content %}
+
+<header>
+  <h1>📖 General Health Information</h1>
+  <p>Learn more about health tips and how our chatbot can help you</p>
+</header>
+
+<div class="info-container">
+  <section class="info-card">
+    <h2>🤖 HEALTH BUDDY </h2>
+    <p>
+      The HEALTH BUDDY  is your AI-powered assistant designed to provide 
+      quick, reliable, and easy-to-understand health guidance. 
+      You can ask about symptoms, get general advice, or learn about common illnesses. 
+    </p>
+  </section>
+
+  <section class="info-card">
+    <h2>🩺 Features</h2>
+    <ul>
+      <li>✔️ Symptom checker & explanations</li>
+      <li>✔️ General health tips and lifestyle guidance</li>
+      <li>✔️ Speech-to-text support</li>
+      <li>✔️ Secure login & personalized experience</li>
+    </ul>
+  </section>
+
+  <section class="info-card">
+    <h2>🌍 Future Enhancements</h2>
+    <p>
+      We are working on integrating the chatbot with the 
+      <strong>World Health Organization (WHO) database</strong> to provide 
+      accurate, real-time global health statistics.  
+    </p>
+    <p>
+      The chatbot will also leverage <strong>OpenAI</strong> for advanced 
+      natural language understanding, making health answers smarter and more accurate.
+    </p>
+  </section>
+</div>
+
+<style>
+  .info-card h2 { color: #4facfe; } /* blue accent */
+</style>
+
+{% endblock %}

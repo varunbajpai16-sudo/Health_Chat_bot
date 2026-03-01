@@ -1,0 +1,133 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Chat | Health Chatbot
+{% endblock %}
+
+{% block content %}
+
+<!-- HEADER -->
+<header>
+  <h1>🤖 Health AI Assistant</h1>
+  <p>Doctor's Advice Chat</p>
+</header>
+
+<!-- CHAT INTERFACE -->
+<div class="chat-container" id="chat-window">
+  <div class="message bot">
+    Hello 👋 How can I help you today?
+  </div>
+</div>
+
+<!-- SEARCH BAR -->
+<section class="search-section">
+  <form id="ask-form" class="search-box">
+    <button type="submit" class="icon">
+      <i class="ri-search-line"></i>
+    </button>
+    <input type="text" id="question" placeholder="Enter symptoms or health question..." required>
+    <button type="submit" class="send-btn">Ask</button>
+  </form>
+</section>
+
+<style>
+  .chat-container {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .message {
+    max-width: 70%;
+    padding: 12px 16px;
+    margin: 10px;
+    border-radius: 16px;
+    line-height: 1.4;
+  }
+
+  .user {
+    background: #4facfe;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 0;
+  }
+
+  .bot {
+    background: #e5e5ea;
+    color: black;
+    align-self: flex-start;
+    border-bottom-left-radius: 0;
+  }
+
+  .search-section {
+    padding: 25px;
+    background: #fff;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+  }
+
+  /* UPDATED SEARCH BAR */
+  .search-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #4facfe;
+    border-radius: 40px;
+    overflow: hidden;
+    background: white;
+    max-width: 600px;
+    margin: 0 auto;
+    height: 48px; /* fixed height */
+  }
+
+  .search-box input {
+    flex: 1;
+    padding: 8px 12px; /* reduced padding */
+    border: none;
+    outline: none;
+    font-size: 15px;
+    line-height: 1.2; /* reduced line height */
+  }
+
+  .search-box .icon,
+  .send-btn {
+    padding: 0 16px; /* reduced padding */
+    height: 100%; /* full height of search bar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .search-box .icon {
+    background: #4facfe;
+    color: white;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .search-box .icon:hover {
+    background: #1e88e5;
+  }
+
+  .send-btn {
+    background: #4facfe;
+    color: white;
+    font-size: 14px; /* slightly smaller */
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .send-btn:hover {
+    background: #1e88e5;
+  }
+</style>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+{% endblock %}
